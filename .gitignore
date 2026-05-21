@@ -1,0 +1,14 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# AI Studio Internal Files
+firebase-applet-config.json
+firebase-blueprint.json
+metadata.json
+security_spec.md
